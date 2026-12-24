@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/sitemap.xml
