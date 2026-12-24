@@ -1,4 +1,4 @@
-# MarioForever 社区网暴开盒、侵犯隐私｜KevinHuang9883、TNT与爬行者、newlife2017
+# MarioForever 社区网暴开盒、侵犯隐私｜KevinHuang9883（newlife2017）、TNT与爬行者
 
 ![MarioForever 社区（封面）](cover.png)
 
