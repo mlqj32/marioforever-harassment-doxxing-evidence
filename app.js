@@ -168,8 +168,8 @@ const STATION_IMAGES = STATION_QUOTES.map(([f], i) => ['evidence/kevinhuang9883/
 
 const REPORTS = [
   ['1', '2025-10-19 15:13', '251670', 'UID:886635...', '人格权-其他', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/01-2025-10-19-ticket-251670.png'],
-  ['2', '截图未显示', '256160', 'UID:886635...', '损害个人名誉', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/02-ticket-256160.png'],
-  ['3', '截图未显示', '257808', 'UID:213619...', '损害个人名誉', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/03-ticket-257808.png'],
+  ['2', '同上', '256160', 'UID:886635...', '损害个人名誉', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/02-ticket-256160.png'],
+  ['3', '同上', '257808', 'UID:213619...', '损害个人名誉', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/03-ticket-257808.png'],
   ['4', '2025-10-21 14:10', '261425', 'UID:886635...', '人格权-其他', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/04-2025-10-21-ticket-261425.png'],
   ['5', '2025-10-21 18:30', '267156', 'UID:886635...', '人格权-其他', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/05-2025-10-21-ticket-267156.png'],
   ['6', '2026-04-18 18:38', '1457752', 'UID:132150...', '损害个人名誉', '修改类型为转载、下架内容、封号等', 'evidence/bilibili-reports/06-2026-04-18-ticket-1457752.png']
@@ -250,8 +250,8 @@ function renderStationGrid() {
 }
 
 function renderTimeline() {
-  return '<ul class="timeline">' + TIMELINE.map(([date, desc, from]) =>
-    `<li><div class="date">${esc(date)} <span class="from">· ${esc(from)}</span></div><p class="desc">${mdInline(desc)}</p></li>`
+  return '<ul class="timeline">' + TIMELINE.map(([date, desc]) =>
+    `<li><div class="date">${esc(date)}</div><p class="desc">${mdInline(desc)}</p></li>`
   ).join('') + '</ul>';
 }
 
@@ -262,7 +262,7 @@ function renderPoints() {
 }
 
 function renderContrast() {
-  return '<table><thead><tr><th>维度</th><th>对方说法（12/13 贴吧帖所附 newlife2017 截图）</th><th>我的回应（12/13 贴吧帖）</th></tr></thead><tbody>' +
+  return '<table><thead><tr><th>维度</th><th>对方诽谤</th><th>回应</th></tr></thead><tbody>' +
     CONTRAST.map(([k, a, b]) => `<tr><td><strong>${esc(k)}</strong></td><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('') +
     '</tbody></table>';
 }
