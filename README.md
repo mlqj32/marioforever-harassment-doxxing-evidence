@@ -2,7 +2,7 @@
 
 ![MF社区（Mario Forever 社区）封面](cover.png)
 
-我是星薇Star / 萝小薇Star（B站 UID `259516939`），独立游戏《萝薇日记》开发者。
+我是星薇Star / 萝小薇Star（B站 UID `259516939`）。
 
 > 说明：本文所称的 **MF社区**，即 Mario Forever 社区（又称 MarioForever 社区、marioforever 社区，亦称 MF 社区）。
 
