@@ -47,6 +47,17 @@ header {
 h1 { font-size: 30px; line-height: 1.35; margin: 0 0 12px; letter-spacing: -0.01em; }
 .subtitle { color: var(--muted); margin: 0; font-size: 15px; }
 
+.cover {
+  margin: 20px 0 0;
+  max-width: 420px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.cover img { display: block; width: 100%; height: auto; }
+
 .notice {
   margin: 24px 0 0;
   padding: 14px 18px;
