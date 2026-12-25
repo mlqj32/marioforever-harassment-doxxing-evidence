@@ -1,9 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/cover.png</image:loc>
+      <image:title>MF社区（Mario Forever 社区）网暴开盒、侵犯隐私｜星薇Star</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/kevinhuang9883/01-%E8%87%AA%E6%8D%9F%E5%85%AB%E7%99%BE%E4%BD%86%E6%95%8C%E6%AF%AB%E5%8F%91%E6%97%A0%E6%8D%9F.png</image:loc>
+      <image:title>站长 KevinHuang9883 发言截图：自损八百但敌毫发无损</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/kevinhuang9883/02-%E6%AC%A2%E8%BF%8E%E9%9C%B2%E5%87%BA%E6%88%91%E7%94%A8%E6%88%B7%E5%90%8D-%E7%B2%89%E4%B8%9D%E6%95%B0%E5%AF%B9%E6%AF%94-%E8%B0%81%E7%BD%91%E6%9A%B4%E8%B0%81.png</image:loc>
+      <image:title>站长 KevinHuang9883 粉丝数对比与挑衅言论截图</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/kevinhuang9883/03-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E9%95%BF%E5%9B%BE.png</image:loc>
+      <image:title>站长 KevinHuang9883 吃瓜表情与截图嘲讽</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/01-2025-10-19-ticket-251670.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 251670（2025-10-19，审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/02-ticket-256160.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 256160（审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/03-ticket-257808.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 257808（审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/04-2025-10-21-ticket-261425.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 261425（2025-10-21，审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/05-2025-10-21-ticket-267156.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 267156（2025-10-21，审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/bilibili-reports/06-2026-04-18-ticket-1457752.png</image:loc>
+      <image:title>B站侵权投诉举报进展反馈 工单 1457752（2026-04-18，审核通过）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/qq-reports/01-2025-10-17-tntqq-%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A.png</image:loc>
+      <image:title>QQ 安全中心举报进展反馈：TNT与爬行者 侵犯公民个人信息/挂人，判罚严重警告（2025-10-17）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mlqj32.github.io/marioforever-harassment-doxxing-evidence/evidence/related-article/01-%E9%87%8D%E6%96%B0%E5%A4%87%E6%A1%88%E7%9B%B8%E5%85%B3%E6%96%87%E7%AB%A0.png</image:loc>
+      <image:title>相关文章：关于「TNT与爬行者」的重新备案</image:title>
+    </image:image>
   </url>
 </urlset>

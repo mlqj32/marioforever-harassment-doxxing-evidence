@@ -160,7 +160,12 @@ const STATION_QUOTES = [
   ['03-聊天记录长图.png', '吃瓜表情和截图嘲讽']
 ];
 
-const STATION_IMAGES = STATION_QUOTES.map(([f], i) => ['evidence/kevinhuang9883/' + f, '站长攻击 / 阴阳截图 #' + (i + 1)]);
+const STATION_IMAGE_ALTS = [
+  '站长 KevinHuang9883 发言截图：有些人是自作聪明，没意识到其作为自损八百但敌毫发无损（来自 REDMI Turbo 5 Max）',
+  '站长 KevinHuang9883 粉丝数对比与挑衅言论截图：我的粉丝数是某人的二十分之一、到底是谁侵权谁谁网暴谁',
+  '站长 KevinHuang9883 吃瓜表情与截图嘲讽'
+];
+const STATION_IMAGES = STATION_QUOTES.map(([f], i) => ['evidence/kevinhuang9883/' + f, '站长攻击 / 阴阳截图 #' + (i + 1), STATION_IMAGE_ALTS[i]]);
 
 const REPORTS = [
   ['1', '2025-10-19 15:13', '251670', 'UID:886635...', '人格权-其他', '清理账号信息、下架内容、封号等', 'evidence/bilibili-reports/01-2025-10-19-ticket-251670.png'],
@@ -231,8 +236,8 @@ function renderStationQuotes() {
 }
 
 function renderStationGrid() {
-  return STATION_IMAGES.map(([img, caption]) =>
-    `<figure class="evidence-item"><a href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(caption)}" loading="lazy"></a><figcaption>${esc(caption)}</figcaption></figure>`
+  return STATION_IMAGES.map(([img, caption, alt]) =>
+    `<figure class="evidence-item"><a href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(alt || caption)}" loading="lazy"></a><figcaption>${esc(caption)}</figcaption></figure>`
   ).join('');
 }
 

@@ -1,8 +1,10 @@
-# MarioForever 社区（Mario Forever 社区）网暴开盒、侵犯隐私｜KevinHuang9883（newlife2017）、TNT与爬行者
+# MF社区（Mario Forever 社区 / MarioForever 社区）网暴开盒、侵犯隐私｜KevinHuang9883（newlife2017）、TNT与爬行者
 
-![MarioForever 社区（封面）](cover.png)
+![MF社区（Mario Forever 社区）封面](cover.png)
 
 我是星薇Star / 萝小薇Star（B站 UID `259516939`），独立游戏《萝薇日记》开发者。
+
+> 说明：本文所称的 **MF社区**，即 Mario Forever 社区（又称 MarioForever 社区、marioforever 社区，亦称 MF 社区）。
 
 **事情的起因是一起形象争议：相关形象我方事发后已主动删除，不再使用，相关图片已从本仓库撤下。** 「TNT与爬行者」发现后，未与我取得任何私下联系，便直接在 B站、QQ空间等平台公开示众我的 UID、QQ号，翻出并公开米画师约稿聊天记录，还在 QQ 空间直接明文挂出我的 QQ 号。随后其所属的 Mario Forever 社区紧跟着起哄，连同站长 KevinHuang9883 一同对我实施定向网暴——公开我的全平台 ID、把我的全部 ID 列入「群组黑名单」、给我扣上「开盒」「刷举报」的帽子、持续转发补档不利文章；2025 年 9—10 月我还遭到不明短信轰炸。事实上，他们那边的人此前还盗过我的 QQ 号。这些网暴、开盒、侵犯隐私行为真实存在，我向 B站提交的 6 次以上侵权投诉与向 QQ 安全中心提交的 2 次举报（侵犯公民个人信息/挂人）已全部审核通过并已实际执行处理。
 
