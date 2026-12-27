@@ -275,6 +275,13 @@ footer {
   color: var(--muted);
 }
 
+#en { scroll-margin-top: 24px; }
+#en h2 { margin-top: 0; }
+#en p, #en li { font-size: 13.5px; }
+#en ul { padding-left: 20px; }
+#en li { margin-bottom: 8px; }
+#en .en-links { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
 @media (max-width: 640px) {
   header { padding-top: 32px; }
   h1 { font-size: 24px; }
