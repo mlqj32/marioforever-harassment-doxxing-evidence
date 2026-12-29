@@ -58,6 +58,8 @@ h1 { font-size: 30px; line-height: 1.35; margin: 0 0 12px; letter-spacing: -0.01
 }
 .cover img { display: block; width: 100%; height: auto; }
 
+.repo-link { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+
 .notice {
   margin: 24px 0 0;
   padding: 14px 18px;
